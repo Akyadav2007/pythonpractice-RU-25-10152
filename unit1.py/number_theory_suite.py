@@ -1,6 +1,7 @@
 # Name: Your Name | Roll No: 001 | Unit: 1 | Question: 1.1
 # Menu-Driven Number Theory & Pattern Suite
-
+#Aman kumar 
+#ERP RU-25-10152
 
 def get_positive_int(prompt):
     """Keep asking until the user enters a valid positive integer."""
@@ -15,6 +16,8 @@ def get_positive_int(prompt):
             print("Number must be positive.")
             continue
         return value
+
+
 
 
 def prime_factors(n):
