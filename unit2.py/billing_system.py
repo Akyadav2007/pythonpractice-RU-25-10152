@@ -1,5 +1,7 @@
 # Name: Your Name | Roll No: 001 | Unit: 2 | Question: 2.1
 # Modular Retail Inventory & Billing System
+#Aman kumar ERP RU-25-10152
+
 from email import utils
 import math
 from datetime import datetime
