@@ -1,5 +1,8 @@
 # Name: Your Name | Roll No: 001 | Unit: 1 | Question: 1.2
 # Text Forensics & Password Policy Auditor
+# Aman kumar
+#ERP RU-25-10152
+
 import re
 
 
@@ -25,6 +28,7 @@ def analyze_paragraph(text):
     print(f"Uppercase: {upper} | Lowercase: {lower} | Digits: {digits} | "
           f"Special: {special} | Spaces: {spaces}")
 
+    
     palindromes = []
     reversed_words = []
     for w in words:
